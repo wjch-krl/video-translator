@@ -1,0 +1,11 @@
+dist/
+node_modules/
+.DS_Store
+coverage/
+tmp/
+*.log
+.env
+.env.*
+*-service-account.json
+service-account*.json
+voicebot-dev-*.json
